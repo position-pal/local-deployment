@@ -148,7 +148,7 @@ services:
       - back-tier
 
   rabbitmq-broker:
-    image: rabbitmq:4-management@sha256:39755f407a3cfaa1daeaf4dc064b8d8e328183064b72abd8a4f477e0157f8062
+    image: rabbitmq:4-management@sha256:a0b371025676e617ecaef8442d73a2b14f90c2af5950c1cabace871629754f8a
     environment:
       RABBITMQ_DEFAULT_USER: guest
       RABBITMQ_DEFAULT_PASS: admin
